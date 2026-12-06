@@ -25,7 +25,7 @@
 ---
 
 ### 📦 Production Case Studies
-- **[APA — Asociación Civil de Plateros](https://github.com/BestiaTantrica/APA)** — Institutional `.org.ar` web platform.
+- **[APA — Asociación Civil de Plateros](https://platerosargentinos.org.ar)** — Institutional `.org.ar` web platform ([Repo](https://github.com/BestiaTantrica/APA)).
 - **[Ecomarvex](https://ecomarvex.com)** — Full-stack commercial web platform & backend automation.
 - **Automated AI Media Pipeline** — Autonomous Python engine combining Swiss Ephemeris, TTS, Whisper sync, and FFmpeg rendering.
 
@@ -33,3 +33,4 @@
 
 ### ⚙️ Core Stack
 `Python` • `Docker` • `FastAPI` • `Playwright` • `SQLite / PostgreSQL` • `Gemini / Groq LLMs` • `AWS / Oracle Cloud`
+
