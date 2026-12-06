@@ -14,6 +14,8 @@
   24/7 customer support trained on your PDFs/DOCX, 12h automatic human takeover, and backend alert API.
 - **[Telegram AI Support Bot (RAG + SQLite + Docker)](https://payhip.com/b/QguVv)** — `$29`
   Reads PDF/DOCX/CSV docs, keeps session memory in SQLite, and runs on `$0/mo` free-tier Gemini + Groq APIs.
+- **[Google Maps B2B Lead Scraper + Email & Social Enricher](https://payhip.com/b/3qezC)** — `$39`
+  Playwright scraper + multi-threaded web enricher exporting clean CSV & Excel (.xlsx) leads, Docker-ready.
 
 ---
 
