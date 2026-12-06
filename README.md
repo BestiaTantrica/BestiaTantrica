@@ -1,0 +1,35 @@
+# Hi, I'm Tomás Reis (BestiaT) 👋
+
+**Python Automation & AI Engineer** building production-ready **RAG chatbots**, **B2B lead scrapers**, and **zero-bloat cloud pipelines**.
+
+🌐 **Portfolio & Catalog:** [bestiatantrica.github.io](https://bestiatantrica.github.io/)
+💼 **LinkedIn:** [linkedin.com/in/tomas-reis-dev](https://www.linkedin.com/in/tomas-reis-dev)
+🛠️ **Freelance Services:** [fiverr.com/tomasreis44](https://www.fiverr.com/tomasreis44)
+🐦 **X / Twitter:** [@BestiaT44](https://x.com/BestiaT44)
+
+---
+
+### 🚀 Digital Products (Instant Download on Payhip)
+- **[WhatsApp AI Support Bot (RAG + 1-Click QR + Docker)](https://payhip.com/b/v91nB)** — `$49`
+  24/7 customer support trained on your PDFs/DOCX, 12h automatic human takeover, and backend alert API.
+- **[Telegram AI Support Bot (RAG + SQLite + Docker)](https://payhip.com/b/QguVv)** — `$29`
+  Reads PDF/DOCX/CSV docs, keeps session memory in SQLite, and runs on `$0/mo` free-tier Gemini + Groq APIs.
+
+---
+
+### 🛠️ Done-For-You Services (Fiverr)
+- **[Google Maps B2B Leads + Email & Social Enrichment](https://es.fiverr.com/s/emdY57j)**
+- **[Custom Python Web Scraper & Automation Alerts](https://es.fiverr.com/s/EmdX5kd)**
+- **[Done-For-You WhatsApp / Telegram AI Bot Setup](https://www.fiverr.com/tomasreis44)**
+
+---
+
+### 📦 Production Case Studies
+- **[APA — Asociación Civil de Plateros](https://github.com/BestiaTantrica/APA)** — Institutional `.org.ar` web platform.
+- **[Ecomarvex](https://ecomarvex.com)** — Full-stack commercial web platform & backend automation.
+- **Automated AI Media Pipeline** — Autonomous Python engine combining Swiss Ephemeris, TTS, Whisper sync, and FFmpeg rendering.
+
+---
+
+### ⚙️ Core Stack
+`Python` • `Docker` • `FastAPI` • `Playwright` • `SQLite / PostgreSQL` • `Gemini / Groq LLMs` • `AWS / Oracle Cloud`
