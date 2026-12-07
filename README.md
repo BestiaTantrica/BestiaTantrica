@@ -30,7 +30,7 @@
 - **[APA — Asociación Civil de Plateros](https://platerosargentinos.org.ar)** — Institutional `.org.ar` web platform ([Repo](https://github.com/BestiaTantrica/APA)).
 - **[Ecomarvex](https://ecomarvex.com)** — Full-stack commercial web platform & backend automation.
 - **Automated AI Media Pipeline** — Autonomous Python engine combining Swiss Ephemeris, TTS, Whisper sync, and FFmpeg rendering.
-- **[Pollos Reis — Operations Manager](https://pollos-reis.surge.sh)** — Offline-first React + Vite + Tailwind PWA for poultry farming operations, batch tracking, FCR/IEE metrics, and WhatsApp reporting ([Repo](https://github.com/BestiaTantrica/pollos-reis)).
+- **[Pollos Reis — Operations Manager](https://bestiatantrica.github.io/pollos-reis/)** — Offline-first React + Vite + Tailwind PWA for poultry farming operations, batch tracking, FCR/IEE metrics, and WhatsApp reporting ([Repo](https://github.com/BestiaTantrica/pollos-reis)).
 
 ---
 
