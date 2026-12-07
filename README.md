@@ -5,7 +5,7 @@
 🌐 **Portfolio & Catalog:** [bestiatantrica.github.io](https://bestiatantrica.github.io/)
 💼 **LinkedIn:** [linkedin.com/in/tomas-reis-dev](https://www.linkedin.com/in/tomas-reis-dev)
 🛠️ **Freelance Services:** [fiverr.com/tomasreis44](https://www.fiverr.com/tomasreis44)
-🐦 **X / Twitter:** [@BestiaT44](https://x.com/BestiaT44)
+🐦 **X / Twitter:** [@BestiaT_dev](https://x.com/BestiaT_dev)
 
 ---
 
