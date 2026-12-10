@@ -16,6 +16,8 @@
   Reads PDF/DOCX/CSV docs, keeps session memory in SQLite, and runs on `$0/mo` free-tier Gemini + Groq APIs.
 - **[Google Maps B2B Lead Scraper + Email & Social Enricher](https://payhip.com/b/3qezC)** — `$39`
   Playwright scraper + multi-threaded web enricher exporting clean CSV & Excel (.xlsx) leads, Docker-ready.
+- **[Pulse Analytics — Self-Hosted AI Web Analytics (FastAPI + SQLite + Docker)](https://payhip.com/b/CyAJz)** — `$39`
+  Cookie-free multi-site analytics (~40 MB RAM) with AI Specialist chat memory, 5-language UI, and Telegram/Email/WhatsApp reports.
 
 ---
 
